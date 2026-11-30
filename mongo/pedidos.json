@@ -1,0 +1,23 @@
+[{
+	"_id": {
+		"$oid": "6b0d966d8eab76a441e5e099"
+	},
+	"id": "53b33232-94dd-4c29-8f34-00313aaf68a3",
+	"email": "prueba@gmail.com",
+	"fecha": {
+		"$date": "2026-11-30T15:29:49.155Z"
+	},
+	"lineas": [
+		{
+			"refArticulo": "477143",
+			"descripcion": "J.S. SATÉN LISO 300H BIES",
+			"descTalla": "90 cm",
+			"descColor": "BEIGE-NATURAL",
+			"pvp": 86.1,
+			"cantidad": 1,
+			"subtotal": 86.1
+		}
+	],
+	"total": 86.1
+}]
+

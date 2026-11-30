@@ -1,0 +1,12 @@
+[{
+	"_id": {
+		"$oid": "6b0d955b8eab76a441e5e097"
+	},
+	"nombre": "prueba1",
+	"email": "prueba@gmail.com",
+	"password": "7d3d3f47c9d58d0daeb85ff782ee387c:53434142ca46ac0d119891aece3e78562358b9730717c9cb67710147a75b39f2120f3beb14046b385c48fa222c71978f6750ea33647b783d2b11d2d8eb27c20c",
+	"creado": {
+		"$date": "2026-11-30T15:25:15.587Z"
+	}
+}]
+
