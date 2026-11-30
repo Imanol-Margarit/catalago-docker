@@ -2,7 +2,7 @@ services:
 
   mongo:
     build: ./mongo
-    image: catalogo-mongo
+    image: ghcr.io/imanol-margarit/catalogo-mongo:1.0
     restart: unless-stopped
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER:?Falta MONGO_USER en .env}
@@ -18,7 +18,7 @@ services:
 
   app:
     build: .
-    image: catalogo-app
+    image: ghcr.io/imanol-margarit/catalogo-app:1.0
     restart: unless-stopped
     environment:
       MONGODB_URI: mongodb://${MONGO_USER}:${MONGO_PASSWORD}@mongo:27017/catalogo?authSource=admin
